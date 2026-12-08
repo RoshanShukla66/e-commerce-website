@@ -283,6 +283,45 @@
   .left-245 {
     left: calc(var(--spacing) * 245);
   }
+  .left-255 {
+    left: calc(var(--spacing) * 255);
+  }
+  .left-265 {
+    left: calc(var(--spacing) * 265);
+  }
+  .left-275 {
+    left: calc(var(--spacing) * 275);
+  }
+  .left-285 {
+    left: calc(var(--spacing) * 285);
+  }
+  .left-295 {
+    left: calc(var(--spacing) * 295);
+  }
+  .left-305 {
+    left: calc(var(--spacing) * 305);
+  }
+  .left-315 {
+    left: calc(var(--spacing) * 315);
+  }
+  .left-325 {
+    left: calc(var(--spacing) * 325);
+  }
+  .left-335 {
+    left: calc(var(--spacing) * 335);
+  }
+  .left-345 {
+    left: calc(var(--spacing) * 345);
+  }
+  .left-355 {
+    left: calc(var(--spacing) * 355);
+  }
+  .left-365 {
+    left: calc(var(--spacing) * 365);
+  }
+  .left-375 {
+    left: calc(var(--spacing) * 375);
+  }
   .z-50 {
     z-index: 50;
   }
@@ -397,23 +436,20 @@
   .h-12 {
     height: calc(var(--spacing) * 12);
   }
+  .h-18 {
+    height: calc(var(--spacing) * 18);
+  }
   .h-47 {
     height: calc(var(--spacing) * 47);
   }
   .h-80 {
     height: calc(var(--spacing) * 80);
   }
-  .h-180 {
-    height: calc(var(--spacing) * 180);
-  }
   .h-auto {
     height: auto;
   }
   .min-h-screen {
     min-height: 100vh;
-  }
-  .w-2 {
-    width: calc(var(--spacing) * 2);
   }
   .w-3 {
     width: calc(var(--spacing) * 3);
@@ -497,9 +533,6 @@
   }
   .overflow-hidden {
     overflow: hidden;
-  }
-  .rounded {
-    border-radius: 0.25rem;
   }
   .rounded-lg {
     border-radius: var(--radius-lg);
