@@ -35,7 +35,7 @@ store.innerHTML = data.slice(1,7).map((product) => {
         ₹${product.price}
     </h3>
 
- <button class="w-full bg-black text-white border border-white/50
+ <button class="btn w-full bg-black text-white border border-white/50
 py-3 rounded-md text-base font-semibold tracking-wider mt-3 mb-4
 hover:bg-white/11 hover:text-white transition-all duration-300 cursor-pointer">
     ADD TO CART
@@ -91,7 +91,7 @@ store2.innerHTML += data2.slice(1,7).map((product2) => {
         ₹${product2.price}
     </h3>
 
-     <button class="w-full bg-black text-white border border-white/50
+     <button class=" btn w-full bg-black text-white border border-white/50
 py-3 rounded-md text-base font-semibold tracking-wider mt-3 mb-4
 hover:bg-white/11 hover:text-white transition-all duration-300 cursor-pointer">
     ADD TO CART
@@ -99,9 +99,11 @@ hover:bg-white/11 hover:text-white transition-all duration-300 cursor-pointer">
     </div>
     `
 }).join("")+ `
-    <h1 id= "shoes" class="col-span-full text-3xl font-bold text-white text-center py-6 bg-black">
+
+    <div id= "shoes" class="col-span-full text-3xl font-bold text-white text-center py-6  bg-black">
         SHOES COLLECTION
-    </h1>
+    </div>
+   
 ` 
 
    
@@ -141,7 +143,7 @@ store3.innerHTML += data3.slice(0 , 6).map((product3) => {
         ₹${product3.price}
     </h3>
 
-     <button class="w-full bg-black text-white border border-white/50
+     <button class=" btn w-full bg-black text-white border border-white/50
 py-3 rounded-md text-base font-semibold tracking-wider mt-3 mb-4
 hover:bg-white/11 hover:text-white transition-all duration-300 cursor-pointer">
     ADD TO CART
@@ -173,7 +175,7 @@ async function getproduct4(){
 store4.innerHTML += data4.products.slice(0,6).map((product4) => {
     return  `
 
-    <div class = "bg-black">
+    <div id="contact" class = "bg-black">
     <img src = "${product4.images[0]}" alt = "not here"
     class = "object-contain w-full h-80 rounded-lg ">
 
@@ -193,20 +195,21 @@ store4.innerHTML += data4.products.slice(0,6).map((product4) => {
         ₹${product4.price}
     </h3>
 
-     <button class="w-full bg-black text-white border border-white/50
+     <button  class=" btn w-full bg-black text-white border border-white/50
 py-3 rounded-md text-base font-semibold tracking-wider mt-3 mb-4
 hover:bg-white/11 hover:text-white transition-all duration-300 cursor-pointer">
+  
     ADD TO CART
 </button>
 
-  
+
     </div>
     `
+
 
 }).join("")
 
 }
-
 
 async function main(){
     await getproduct();
@@ -217,6 +220,12 @@ async function main(){
 main()
 
 
+const login = document.querySelector(".login")
+
+login.addEventListener("click", () => {
+  window.open("http://127.0.0.1:3000/src/login.html?pscode-livepreview=true", "_blank")
+   
+})
 
 
 
