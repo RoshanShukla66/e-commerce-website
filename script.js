@@ -175,7 +175,7 @@ async function getproduct4(){
 store4.innerHTML += data4.products.slice(0,6).map((product4) => {
     return  `
 
-    <div id="contact" class = "bg-black">
+    <div class = "bg-black">
     <img src = "${product4.images[0]}" alt = "not here"
     class = "object-contain w-full h-80 rounded-lg ">
 
@@ -220,12 +220,13 @@ async function main(){
 main()
 
 
-const login = document.querySelector(".login")
+const login = document.querySelector(".login");
 
-login.addEventListener("click", () => {
-  window.open("http://127.0.0.1:3000/src/login.html?pscode-livepreview=true", "_blank")
-   
-})
+if (login) {
+    login.addEventListener("click", () => {
+        window.location.href = "./login.html";
+    });
+}
 
 
 
