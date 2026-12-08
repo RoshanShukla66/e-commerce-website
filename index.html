@@ -6,43 +6,192 @@
     <title>e-commerce</title>
       <link href="./output.css" rel="stylesheet">
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+      <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
 </head>
-<body class="m-0 p-0 box-border">
-    <header class="w-full h-auto bg-[#111111] text-white my-5">
-       <div class="flex justify-between items-center border border-[#555555]">
-        <img src="logo 2.png" alt="logo" class="logo w-15 h-15 object-contain bg-white ml-10 ">
-         <div>
-       <input
-       type="text"
-       placeholder="Search products..."
-       class="bg-[#111111] text-white border border-[#555555] placeholder:text-gray-400 focus:border-white outline-none rounded-md px-4 py-2"/>
-          <i class="fa-solid fa-magnifying-glass text-white text-xl cursor-pointer hover:text-gray-400 transition duration-300" ></i>
-            </div>
+<body class="m-0 p-0 box-border w-full">
+   
+<header class="w-full h-auto bg-[#111111] text-white my-5">
 
-       <div class="mr-10 flex gap-6">
-        <i class="fa-regular fa-user text-white text-xl cursor-pointer hover:text-gray-400 transition duration-300"></i>
-        <i class="fa-solid fa-bag-shopping text-white text-xl cursor-pointer hover:text-gray-400 transition duration-300"></i>
-        </div>
+  <div class="flex flex-wrap justify-between items-center gap-4 border border-[#555555] px-4 md:px-8 py-4">
 
-       </div>
+    <!-- Logo -->
+    <img
+      src="logo 2.png"
+      alt="logo"
+      class="w-12 h-12 md:w-15 md:h-15 object-contain bg-white"
+    />
 
+    <!-- Search Bar -->
+    <div class="flex items-center flex-1 min-w-37.5 max-w-md mx-2">
+      <input
+        type="text"
+        placeholder="Search products..."
+        class="w-full min-w-0 bg-[#111111] text-white border border-[#555555] placeholder:text-gray-400 focus:border-white outline-none rounded-md px-3 md:px-4 py-2 text-sm md:text-base"
+      />
+
+      <i class="fa-solid fa-magnifying-glass text-white text-lg md:text-xl cursor-pointer hover:text-gray-400 transition duration-300 ml-3"></i>
+    </div>
+
+    <!-- Icons -->
+    <div class="flex items-center gap-4 md:gap-6">
+      <i class="login fa-regular fa-user text-white text-lg md:text-xl cursor-pointer hover:text-gray-400 transition duration-300" ></i>
+
+      <i id="super" class="fa-solid fa-bag-shopping hidden text-white text-lg md:text-xl cursor-pointer hover:text-gray-400 transition duration-300"></i>
+    </div>
+
+  </div>
+</header>
      
-       <nav class="capitalize flex justify-center items-center gap-11 font-bold text-sm  md:text-lg py-4 font-montserrat">
-           <a href="#home">home</a>
-           <a href="#shop">shop</a>
-           <a href="#men">men</a>
-           <a href="#women">women</a>
-           <a href="#contack">contact</a>
+       <nav class="capitalize flex  justify-around  md:justify-center items-center md:gap-11 font-bold text-sm  md:text-lg mb-4 font-montserrat">
+           <a href="#men">Men</a>
+           <a href="#women">Women</a>
+           <a href="#shoes">Shoes</a>
+           <a href="#watch">Watch</a>
+           <a href="#contact">Contact</a>
        </nav>
     </header>
 
-     <h1 class="col-span-full text-3xl font-bold text-white text-center py-6 bg-black ">
+     <h1 id="men" class="col-span-full text-3xl font-bold text-white text-center py-6 bg-black ">
         MEN COLLECTION
     </h1>
     <div  id="container" class="
     grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-3 gap-5 p-5  ">       
     </div>
+
+    <div id="contact"  class="relative  bg-black w-full overflow-hidden">
+
+            <!-- <div class="w-2 h-47 bg-white absolute left-5"></div>
+            <div class="w-2 h-47 bg-white absolute left-15"></div>
+            <div class="w-2 h-47 bg-white absolute left-25"></div>
+            <div class="w-2 h-47 bg-white absolute left-35"></div>
+            <div class="w-2 h-47 bg-white absolute left-45"></div>
+            <div class="w-2 h-47 bg-white absolute left-55"></div>
+            <div class="w-2 h-47 bg-white absolute left-65"></div>
+            <div class="w-2 h-47 bg-white absolute left-75"></div>
+            <div class="w-2 h-47 bg-white absolute left-85"></div>
+            <div class="w-2 h-47 bg-white absolute left-95"></div>
+            <div class="w-2 h-47 bg-white absolute left-105"></div>
+            <div class="w-2 h-47 bg-white absolute left-115"></div>
+            <div class="w-2 h-47 bg-white absolute left-125"></div>
+            <div class="w-2 h-47 bg-white absolute left-135"></div>
+            <div class="w-2 h-47 bg-white absolute left-145"></div>
+            <div class="w-2 h-47 bg-white absolute left-155"></div>
+            <div class="w-2 h-47 bg-white absolute left-165"></div>
+            <div class="w-2 h-47 bg-white absolute left-175"></div>
+            <div class="w-2 h-47 bg-white absolute left-185"></div>
+            <div class="w-2 h-47 bg-white absolute left-195"></div>
+            <div class="w-2 h-47 bg-white absolute left-205"></div>
+            <div class="w-2 h-47 bg-white absolute left-215"></div>
+            <div class="w-2 h-47 bg-white absolute left-225"></div>
+            <div class="w-2 h-47 bg-white absolute left-235"></div>
+            <div class="w-2 h-47 bg-white absolute left-245"></div> -->
+           
+            
+
+        <h3  class="text-center font-semibold font-serif text-2xl md:text-3xl text-white py-6 ">Creator & Developer</h3>
+          
+        <div class="owner overflow-hidden relative flex items-center justify-center h-47 shrink-0">
+            <div class="w-3 h-180 bg-white absolute left-5 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-15 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-25 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-35 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-45 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-55 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-65 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-75 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-85 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-95 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-105 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-115 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-125 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-135 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-145 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-155 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-165 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-175 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-185 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-195 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-205 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-215 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-225 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-235 mt-0"></div>
+            <div class="w-3 h-47 bg-white absolute left-245 mt-0"></div>
+            
+             <h1 class="rgb-border text-center  border-white relative z-50  text-2xl md:text-4xl font-extrabold font-sans tracking-wider uppercase text-white mt-fit px-6 py-4 md:px-10 md:py-5 rounded-none">
+         Roshan  Shukla
+         </h1>
+         </div>
+           </div>
+
+          <div class="text-center text-white px-4 py-6 bg-black">
+
+    <h2 class="text-2xl md:text-3xl font-bold">
+        Code • Create • Innovate
+    </h2>
+
+    <p class="text-gray-300 text-base mt-3">
+        Turning Ideas Into Digital Reality.
+    </p>
+
+    <h3 class="text-xl font-semibold mt-6">
+        Connect With Me
+    </h3>
+
+    <div class="grid grid-cols-4 gap-2 max-w-lg mx-auto mt-5">
+
+        
+        <a href="YOUTUBE_LINK" target="_blank"
+           rel="noopener noreferrer"
+           class="flex flex-col items-center gap-2 hover:text-red-500 transition">
+
+            <i class="fa-brands fa-youtube text-2xl"></i>
+
+            <span class="text-xs sm:text-base">YouTube</span>
+        </a>
+
+     
+        <a href="GITHUB_LINK" target="_blank"
+           rel="noopener noreferrer"
+           class="flex flex-col items-center gap-2 hover:text-gray-400 transition">
+
+            <i class="fa-brands fa-github text-2xl"></i>
+
+            <span class="text-xs sm:text-base">GitHub</span>
+        </a>
+
+  
+        <a href="LINKEDIN_LINK" target="_blank"
+           rel="noopener noreferrer"
+           class="flex flex-col items-center gap-2 hover:text-blue-500 transition">
+
+            <i class="fa-brands fa-linkedin-in text-2xl"></i>
+
+            <span class="text-xs sm:text-base">LinkedIn</span>
+        </a>
+
+        <a href="INSTAGRAM_LINK" target="_blank"
+           rel="noopener noreferrer"
+           class="flex flex-col items-center gap-2 hover:text-pink-500 transition">
+
+            <i class="fa-brands fa-instagram text-2xl"></i>
+
+            <span class="text-xs sm:text-base">Instagram</span>
+        </a>
+
+    </div>
+
+    <hr class="border-gray-600 w-full max-w-lg mx-auto my-6">
+
+    <p class="text-gray-400 text-base">
+        Designed with Passion. Built with Purpose.
+    </p>
+
+    <p class="text-gray-400 text-xs sm:text-sm mt-4">
+        &copy; 2026 Roshan Shukla. All Rights Reserved.
+    </p>
+
+</div>
     
     <script src="script.js"></script>
 </body>
